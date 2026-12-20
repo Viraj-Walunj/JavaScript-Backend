@@ -19,7 +19,7 @@ const videoSchema = new Schema({
         required: true
     },
     duration: {
-        tyype: Number,
+        type: Number,
         required: true
     },
     views: {

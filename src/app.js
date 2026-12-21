@@ -17,9 +17,11 @@ app.use(cookieParser()) //used for accessing and setting cokkies in users browse
 //routes import
 import userRouter from './routes/user.routes.js'
 import healthcheckRouter from './routes/healthcheck.routes.js'
+import dashboardRouter from "./routes/dashboard.routes.js"
 
 //routes declaration
 app.use("/api/v1/users", userRouter)  // http://localhost:8000//api/v1/users/register
 app.use("/api/v1/healthcheck", healthcheckRouter)
+app.use("/api/v1/dashboard", dashboardRouter)
 
 export {app}
